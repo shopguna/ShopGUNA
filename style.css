@@ -208,3 +208,150 @@ hr,
 .heading {
   border-color: var(--sg-rose) !important;
 }
+/* SHOPGUNA - CORRECTED FINAL THEME */
+
+:root {
+  --ink: #000000;
+  --muted: #000000;
+  --cream: #F7E8EA;
+  --rose: #B97991;
+  --line: #D6A5B3;
+  --sage: #E9CCD3;
+  --lavender-blush: #F7E8EA;
+  --pastel-pink: #E9CCD3;
+  --pink-champagne: #D6A5B3;
+  --light-pink: #B97991;
+  --watermelon: #B97991;
+}
+
+/* All text black */
+body,
+body * {
+  color: #000000 !important;
+}
+
+/* Main backgrounds */
+body,
+.section,
+.hero,
+.shop-section,
+.reviews,
+.faq-section,
+.about-section {
+  background-color: #F7E8EA !important;
+}
+
+/* Announcement and header */
+.announcement,
+.reels,
+.process-section {
+  background-color: #E9CCD3 !important;
+}
+
+.site-header {
+  background-color: #FFFFFF !important;
+  border-color: #D6A5B3 !important;
+}
+
+.brand-mark,
+.bag-button span {
+  color: #000000 !important;
+  background-color: #D6A5B3 !important;
+}
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(circle at 85% 15%, #E9CCD3, transparent 40%),
+    linear-gradient(135deg, #F7E8EA, #FFFFFF, #E9CCD3) !important;
+}
+
+.hero h1 em,
+.hero .eyebrow,
+.hero-intro {
+  color: #000000 !important;
+}
+
+/* Other sections */
+.custom-section {
+  background-color: #E9CCD3 !important;
+}
+
+.custom-preview,
+.bulk-section {
+  background-color: #D6A5B3 !important;
+}
+
+.preview-card,
+.product-card,
+.review-grid blockquote,
+.faq-list details,
+.photo-note {
+  background-color: #FFFFFF !important;
+}
+
+/* Reels */
+.reel-one {
+  background: linear-gradient(145deg, #B97991, #E9CCD3) !important;
+}
+
+.reel-two {
+  background: linear-gradient(145deg, #D6A5B3, #F7E8EA) !important;
+}
+
+.reel-three {
+  background: linear-gradient(145deg, #8A546C, #B97991) !important;
+}
+
+/* Buttons */
+.btn-dark,
+.category.active {
+  background-color: #B97991 !important;
+  border-color: #B97991 !important;
+}
+
+.btn-light,
+.category,
+.swatch,
+.bag-button {
+  background-color: #FFFFFF !important;
+  border-color: #D6A5B3 !important;
+}
+
+/* Floating details */
+.floating-sticker,
+.sticker {
+  background-color: #E9CCD3 !important;
+}
+
+/* Product and form borders */
+.product-image,
+.search,
+.custom-copy input,
+.custom-copy select,
+.custom-copy textarea {
+  border-color: #D6A5B3 !important;
+}
+
+.custom-copy input,
+.custom-copy select,
+.custom-copy textarea,
+.search {
+  background-color: #FFFFFF !important;
+}
+
+/* Footer and mobile navigation */
+footer {
+  background-color: #E9CCD3 !important;
+}
+
+.mobile-nav {
+  background-color: #FFFFFF !important;
+  border-color: #D6A5B3 !important;
+}
+
+/* Bag and popup */
+.bag-drawer,
+.product-modal {
+  background-color: #F7E8EA !important;
+}
