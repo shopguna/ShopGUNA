@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f1eb">
+  <meta name="description" content="GUNA — handmade crochet flowers, accessories, memory hoops and custom gifts.">
+  <title>GUNA — Handmade with Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">✦ Handmade with Love &nbsp; ✿ Custom Colors & Names &nbsp; ✦ Direct WhatsApp Orders &nbsp; ✿ Bulk & Return Gifts</div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✿</span><span>GUNA<small>HANDMADE WITH LOVE</small></span></a>
+    <nav class="desktop-nav"><a href="#shop">Shop</a><a href="#reels">Behind the Stitches</a><a href="#custom">Customize</a><a href="#about">Our Story</a></nav>
+    <button class="bag-button" id="openBag">♡ Bag <span id="bagCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HANDMADE BOUTIQUE · @SHOPGUNA</p>
+        <h1>Little Things,<br><em>Handmade with Love.</em></h1>
+        <p class="hero-intro">Everlasting crochet flowers, charming accessories, personalized memory hoops & curated gift hampers crafted slowly for everyday smiles.</p>
+        <div class="hero-actions"><a class="btn btn-dark" href="#shop">Explore Collection <span>→</span></a><a class="btn btn-light" href="#custom">✦ Customize a Gift</a></div>
+        <div class="hero-promises"><div><b>100%</b><span>Handcrafted</span></div><div><b>Custom</b><span>Colors & Names</span></div><div><b>Pan-India</b><span>Gift Ready</span></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1100&q=85" alt="Soft pastel flowers"></div>
+        <div class="photo-note">made slowly<br>with love <span>♡</span></div>
+        <div class="floating-sticker">A little joy<br>in every stitch ✿</div>
+      </div>
+    </section>
+
+    <section class="reels section" id="reels">
+      <div class="section-heading"><div><p class="eyebrow">● @SHOPGUNA · REELS</p><h2>Behind the Stitches</h2><p>Swipe to see how bouquets, hoops, and gift hampers are crafted by hand.</p></div><a class="text-link" href="https://www.instagram.com/shopguna/" target="_blank" rel="noopener">All Reels on Instagram ↗</a></div>
+      <div class="reel-strip">
+        <a class="reel-tile reel-one" href="https://www.instagram.com/shopguna/" target="_blank"><span>01 / THE MAKING</span><b>Every stitch<br>has a story.</b><i>Watch on Instagram ↗</i></a>
+        <a class="reel-tile reel-two" href="https://www.instagram.com/shopguna/" target="_blank"><span>02 / LITTLE DETAILS</span><b>Made by hand,<br>made for you.</b><i>Watch on Instagram ↗</i></a>
+        <a class="reel-tile reel-three" href="https://www.instagram.com/shopguna/" target="_blank"><span>03 / GIFT WRAPPING</span><b>Wrapped with<br>extra love.</b><i>Watch on Instagram ↗</i></a>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">COLLECTIONS</p><h2>Shop by Category</h2><p>Thoughtful little keepsakes for all your lovely moments.</p></div></div>
+      <div class="category-row" id="categories">
+        <button class="category active" data-category="All"><span>✿</span>All creations</button>
+        <button class="category" data-category="Bouquets"><span>❀</span>Crochet bouquets</button>
+        <button class="category" data-category="Accessories"><span>♡</span>Accessories</button>
+        <button class="category" data-category="Keepsakes"><span>☼</span>Memory hoops</button>
+        <button class="category" data-category="Gifts"><span>🎁</span>Gift hampers</button>
+      </div>
+      <div class="section-heading catalogue-heading"><div><p class="eyebrow">BOUTIQUE CATALOGUE</p><h2>Handmade Creations</h2><p>Tap any piece for details, or add multiple items to your Inquiry Bag.</p></div><input id="searchInput" class="search" type="search" placeholder="⌕  Search flowers, hoops, hampers..."></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No creations found. Try another search.</p>
+    </section>
+
+    <section class="process-section section">
+      <div class="center-heading"><p class="eyebrow">SIMPLE PROCESS</p><h2>How It Works</h2></div>
+      <div class="steps">
+        <article><span>01</span><h3>Pick Designs</h3><p>Browse catalogue or add items to your Inquiry Bag.</p></article>
+        <article><span>02</span><h3>WhatsApp Chat</h3><p>Finalize colors, custom names & delivery date.</p></article>
+        <article><span>03</span><h3>Handcrafted</h3><p>Made slowly by hand with soft yarn & care.</p></article>
+        <article><span>04</span><h3>Gift Ready</h3><p>Wrapped neatly with love for big smiles.</p></article>
+      </div>
+    </section>
+
+    <section class="custom-section section" id="custom">
+      <div class="custom-copy"><p class="eyebrow">✦ MADE JUST FOR YOU</p><h2>Customize Your Gift</h2><p>Pick a yarn palette, gift type & custom name to preview your idea and send it directly on WhatsApp.</p>
+        <form id="customForm">
+          <label>1. Color Mood</label><div class="swatches"><button type="button" class="swatch selected" data-color="Soft Blush Pink" style="--swatch:#e8b8bd">Blush</button><button type="button" class="swatch" data-color="Sage Green" style="--swatch:#a9b8a0">Sage</button><button type="button" class="swatch" data-color="Sunshine Yellow" style="--swatch:#e9ca72">Yellow</button><button type="button" class="swatch" data-color="Warm Cream" style="--swatch:#e8ddc7">Cream</button><button type="button" class="swatch" data-color="Lavender" style="--swatch:#b9a7ca">Lavender</button></div>
+          <label for="creationType">2. Creation Type</label><select id="creationType"><option>Crochet Bouquet</option><option>Memory Hoop</option><option>Accessories</option><option>Gift Hamper</option><option>Something else</option></select>
+          <label for="occasion">3. Occasion</label><select id="occasion"><option>Birthday Gift</option><option>Anniversary</option><option>Wedding</option><option>Baby Shower</option><option>Just Because</option><option>Return Gifts</option></select>
+          <label for="customNote">4. Name / Date / Note (Optional)</label><input id="customNote" type="text" placeholder="e.g. Ananya & Kabir · 14 Feb">
+          <button class="btn btn-dark full" type="submit">Send Custom Idea on WhatsApp ↗</button>
+        </form>
+      </div>
+      <div class="custom-preview"><div class="preview-card"><div class="preview-flower">✿</div><p>GUNA · HANDMADE WITH LOVE</p><h3 id="previewTitle">Crochet Bouquet</h3><span id="previewColor">Mood: Soft Blush Pink</span><small id="previewOccasion">For Birthday Gift</small></div><div class="preview-caption">Your idea, made with love. ♡</div></div>
+    </section>
+
+    <section class="reviews section">
+      <div class="center-heading"><p class="eyebrow">CUSTOMER LOVE</p><h2>Smiles We’ve Wrapped</h2></div>
+      <div class="review-grid"><blockquote><div>★★★★★</div>“Ordered a custom sunflower bouquet for my best friend’s birthday — the yarn quality and wrapping looked straight out of a boutique.”<cite>— Riya S. · Crochet Bouquet</cite></blockquote><blockquote><div>★★★★★</div>“The memory hoop with our wedding date was so neat and personal. Everyone asked where we got it made!”<cite>— Meera & Dev · Memory Hoop</cite></blockquote><blockquote><div>★★★★★</div>“Got 25 mini charm keychains as baby shower return favors. Delivered on time and packed individually with cute tags.”<cite>— Aditi K. · Bulk Favors</cite></blockquote></div>
+    </section>
+
+    <section class="bulk-section section"><div><p class="eyebrow">BULK & EVENT GIFTING</p><h2>Little Gifts. Big Smiles.</h2><p>Return gifts, wedding favors, bridesmaid hampers & curated handmade boxes tailored to your event theme.</p><a class="btn btn-dark" href="#" id="bulkLink">Enquire for Bulk Orders →</a></div><div class="bulk-art">♡<span>little<br>moments</span>✿</div></section>
+
+    <section class="about-section section" id="about"><div class="about-mark">G</div><div><p class="eyebrow">ABOUT GUNA</p><h2>Every Stitch Tells a Story.</h2><p>Thoughtfully made by hand with patience, warmth, and creativity—bringing joy through everlasting crochet pieces, hampers, and personalized keepsakes.</p><a class="text-link" href="https://www.instagram.com/shopguna/" target="_blank" rel="noopener">Follow our little world @shopguna ↗</a></div></section>
+
+    <section class="faq-section section"><div class="center-heading"><p class="eyebrow">GOOD TO KNOW</p><h2>Frequently Asked Questions</h2></div><div class="faq-list">
+      <details><summary>How long does a custom handmade order take?</summary><p>Most single pieces take 3–6 days to handcraft depending on detailing. Bulk return-gift orders usually need 2–3 weeks—reach out early on WhatsApp so we can reserve your slot!</p></details>
+      <details><summary>Can I customize colors, flowers, or add a name tag?</summary><p>Yes! Almost every piece is made-to-order. You can pick your yarn shades, wrapping paper tone, hoop text, or combine items into a custom gift hamper.</p></details>
+      <details><summary>How do I place an order?</summary><p>Add your favorite creations to the Inquiry Bag (or tap Ask on any item) and send the pre-filled message on WhatsApp. We’ll confirm pricing, customization, and dispatch details right there.</p></details>
+    </div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">✿</span><span>GUNA<small>HANDMADE WITH LOVE</small></span></a><p>Handmade with Love. Thoughtful gifts, one stitch at a time.</p><div><a href="https://www.instagram.com/shopguna/" target="_blank">Instagram @shopguna</a><a href="#" id="footerWhatsApp">WhatsApp ↗</a></div><small>© <span id="year"></span> GUNA (@shopguna). Handmade with Love.</small></footer>
+
+  <nav class="mobile-nav"><a href="#home">⌂<small>Home</small></a><a href="#reels">▶<small>Reels</small></a><a href="#shop">✿<small>Shop</small></a><a href="#custom">✦<small>Custom</small></a><button id="mobileBag">♡<small><span id="mobileBagCount">0</span> Bag</small></button></nav>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="bag-drawer" id="bagDrawer"><div class="drawer-head"><div><p class="eyebrow">YOUR SHORTLIST</p><h2>Your Inquiry Bag</h2></div><button class="close-button" id="closeBag">×</button></div><div id="bagItems" class="bag-items"><p class="bag-empty">Your bag is waiting for something lovely. ♡</p></div><button class="btn btn-dark full" id="sendBag">Send Inquiry on WhatsApp ↗</button></aside>
+  <div class="product-modal" id="productModal" aria-hidden="true"><button class="close-button modal-close" id="closeModal">×</button><div id="modalContent"></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
