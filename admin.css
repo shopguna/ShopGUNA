@@ -1,1 +1,123 @@
 :root{--ink:#35232a;--muted:#806b72;--blush:#FFE5EC;--pink:#FFB3C6;--champagne:#FFC2D1;--light:#FF8FAB;--watermelon:#FB6F92;--line:#f2cbd6}*{box-sizing:border-box}body{margin:0;background:#fff8fa;color:var(--ink);font:14px 'DM Sans',sans-serif}header{height:68px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line)}.brand{font:700 22px 'Playfair Display',serif;letter-spacing:.12em}.brand small{display:block;font:9px 'DM Sans';letter-spacing:.2em;color:var(--muted)}header span,.eyebrow{font-size:10px;letter-spacing:.17em;color:#c45e7b;font-weight:700}header button,.secondary{background:white;border:1px solid var(--line);padding:10px 16px;border-radius:8px;color:var(--ink);cursor:pointer}main{max-width:1100px;margin:40px auto;padding:0 20px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 12px 40px #8f53600b}.login{max-width:430px;margin:9vh auto}.login h1,.welcome h1{font:36px 'Playfair Display';margin:8px 0}.login form{display:grid;gap:10px;margin-top:24px}.login input,.product-form input,.product-form select,.product-form textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fffafd;color:var(--ink);font:inherit}.primary{background:var(--watermelon);border:0;color:white;padding:12px 18px;border-radius:8px;font-weight:700;cursor:pointer}.login .primary{margin-top:8px}.message{color:#b33c61;font-size:12px}.welcome{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px}.welcome a{color:#c34e70}.tabs{display:flex;gap:8px;margin-bottom:14px}.tab{border:1px solid var(--line);background:white;padding:12px 18px;border-radius:10px;cursor:pointer}.tab.active{background:var(--blush);border-color:var(--pink)}.section-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}.section-head h2{font:27px 'Playfair Display';margin:0 0 5px}.section-head p,.login>p{color:var(--muted);margin:0}.product-form{background:#fff8fa;border:1px solid var(--line);padding:20px;border-radius:12px;margin-bottom:22px}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.form-grid label{display:grid;gap:7px;font-size:12px;font-weight:600}.form-grid .wide{grid-column:1/-1}.form-grid small{font-weight:400;color:var(--muted)}.form-grid .check{display:flex;align-items:center;grid-column:1/-1}.form-grid .check input{width:auto}.preview{max-width:150px;max-height:130px;object-fit:cover;border-radius:8px}.actions{display:flex;gap:10px;margin-top:16px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;padding:13px;border-bottom:1px solid #f5e4e9;font-size:12px}th{color:var(--muted);font-weight:700}.thumb{width:48px;height:48px;object-fit:cover;border-radius:8px}.row-actions{display:flex;gap:6px}.row-actions button{border:1px solid var(--line);background:white;padding:7px 9px;border-radius:6px;cursor:pointer}.status{padding:5px 8px;border-radius:20px;background:var(--blush)}@media(max-width:650px){main{margin:22px auto;padding:0 12px}.panel{padding:17px}.welcome{display:block}.section-head{align-items:start;flex-direction:column}.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:auto}header{padding:0 4%}header span{font-size:8px}}
+/* SHOPGUNA - NEW PINK PALETTE */
+
+:root {
+  --ink: #000000;
+  --muted: #000000;
+  --cream: #FFE5EC;
+  --line: #FFC2D1;
+}
+
+/* All text black */
+*,
+*::before,
+*::after {
+  color: #000000 !important;
+}
+
+/* Main backgrounds */
+body,
+header,
+.drawer,
+.modal {
+  background-color: #FFE5EC;
+}
+
+.ticker {
+  background: #FF8FAB;
+}
+
+.ticker button {
+  background: #FF8FAB;
+}
+
+.hero {
+  background: #FFC2D1;
+}
+
+.shop {
+  background: #FFE5EC;
+}
+
+.process {
+  background: #FFB3C6;
+}
+
+.custom {
+  background: #FFC2D1;
+}
+
+.preview-wrap {
+  background: #FFB3C6;
+}
+
+.preview {
+  background: #FFE5EC;
+}
+
+.bulk {
+  background: #FFB3C6;
+}
+
+.about {
+  background: #FFC2D1;
+}
+
+.faq {
+  background: #FFE5EC;
+}
+
+footer {
+  background: #FF8FAB;
+}
+
+/* Buttons and highlights */
+.dark,
+.categories button.active,
+.tabs button.active {
+  background: #FF8FAB;
+  color: #000000 !important;
+}
+
+.light,
+.categories button,
+.tabs button,
+.bag-open {
+  background: #FFE5EC;
+  color: #000000 !important;
+}
+
+.logo,
+.hero h1 em,
+.eyebrow,
+.seal,
+.promises b {
+  color: #000000 !important;
+}
+
+.reels > button {
+  background: linear-gradient(140deg, #FF8FAB, #FFC2D1);
+}
+
+.reels > button:nth-child(2) {
+  background: linear-gradient(140deg, #FFB3C6, #FFE5EC);
+}
+
+.reels > button:nth-child(3) {
+  background: linear-gradient(140deg, #FFC2D1, #FF8FAB);
+}
+
+.sticker {
+  background: #FFB3C6;
+}
+
+.mobile {
+  background: #FFE5EC;
+}
+
+input,
+select,
+textarea {
+  color: #000000 !important;
+  background-color: #FFE5EC;
+}
