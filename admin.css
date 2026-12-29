@@ -121,3 +121,212 @@ textarea {
   color: #000000 !important;
   background-color: #FFE5EC;
 }
+/* =====================================
+   SHOPGUNA — FINAL BRAND COLOUR THEME
+   ===================================== */
+
+:root {
+  --sg-blush: #F7E8EA;
+  --sg-dusty: #E9CCD3;
+  --sg-rose: #D6A5B3;
+  --sg-mauve: #B97991;
+  --sg-deep: #8A546C;
+  --sg-plum: #593849;
+
+  --sg-white: #FFFFFF;
+  --sg-black: #000000;
+}
+
+/* Global typography */
+*,
+*::before,
+*::after {
+  color: var(--sg-black) !important;
+}
+
+/* Main page */
+body {
+  background: var(--sg-blush) !important;
+  color: var(--sg-black) !important;
+}
+
+/* Announcement bar */
+.ticker {
+  background: var(--sg-dusty) !important;
+}
+
+.ticker button {
+  background: var(--sg-rose) !important;
+}
+
+/* Header and navigation */
+header {
+  background: var(--sg-white) !important;
+  border-bottom: 1px solid var(--sg-rose);
+}
+
+header nav a,
+.logo,
+.bag-open {
+  color: var(--sg-black) !important;
+}
+
+.bag-open {
+  background: var(--sg-blush) !important;
+  border-color: var(--sg-rose) !important;
+}
+
+.count {
+  background: var(--sg-mauve) !important;
+}
+
+/* Hero section */
+.hero {
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      var(--sg-dusty),
+      transparent 38%
+    ),
+    linear-gradient(
+      135deg,
+      var(--sg-blush),
+      var(--sg-white),
+      var(--sg-dusty)
+    ) !important;
+}
+
+.hero h1,
+.hero h1 em,
+.hero p,
+.hero .eyebrow {
+  color: var(--sg-black) !important;
+  -webkit-text-fill-color: var(--sg-black) !important;
+}
+
+/* Main sections */
+.section,
+.shop,
+.faq {
+  background: var(--sg-blush) !important;
+}
+
+#reels,
+.process,
+.custom,
+.about {
+  background: var(--sg-dusty) !important;
+}
+
+.bulk,
+.preview-wrap {
+  background: var(--sg-rose) !important;
+}
+
+.preview {
+  background: var(--sg-white) !important;
+}
+
+/* Headings and descriptions */
+h1, h2, h3, h4,
+p, small, span, label,
+.eyebrow, .heading {
+  color: var(--sg-black) !important;
+}
+
+/* Buttons */
+.btn.dark,
+.categories button.active,
+.tabs button.active {
+  background: var(--sg-mauve) !important;
+  color: var(--sg-black) !important;
+  border-color: var(--sg-mauve) !important;
+}
+
+.btn.light,
+.categories button,
+.tabs button {
+  background: var(--sg-white) !important;
+  color: var(--sg-black) !important;
+  border: 1px solid var(--sg-rose) !important;
+}
+
+/* Cards and product areas */
+.product-card,
+.card,
+.reel-card {
+  background: var(--sg-white) !important;
+  border-color: var(--sg-rose) !important;
+}
+
+.reels > button {
+  background: linear-gradient(
+    145deg,
+    var(--sg-dusty),
+    var(--sg-rose)
+  ) !important;
+  border-color: var(--sg-rose) !important;
+}
+
+/* Decorative elements */
+.sticker {
+  background: var(--sg-dusty) !important;
+}
+
+.note {
+  background: var(--sg-white) !important;
+}
+
+.seal {
+  background: var(--sg-rose) !important;
+  border-color: var(--sg-deep) !important;
+}
+
+/* FAQ */
+.faq-list details {
+  background: var(--sg-white) !important;
+  border-color: var(--sg-rose) !important;
+}
+
+/* Footer */
+footer {
+  background: var(--sg-dusty) !important;
+}
+
+/* Forms and inputs */
+input,
+select,
+textarea {
+  background: var(--sg-white) !important;
+  color: var(--sg-black) !important;
+  border-color: var(--sg-rose) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--sg-black) !important;
+  opacity: 0.65;
+}
+
+/* Mobile navigation */
+.mobile {
+  background: var(--sg-white) !important;
+  border-top: 1px solid var(--sg-rose) !important;
+}
+
+/* Drawer and popup */
+.drawer,
+.modal {
+  background: var(--sg-blush) !important;
+}
+
+.drawer-head {
+  border-bottom-color: var(--sg-rose) !important;
+}
+
+/* Borders and separators */
+hr,
+.divider,
+.heading {
+  border-color: var(--sg-rose) !important;
+}
