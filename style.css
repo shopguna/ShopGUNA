@@ -355,3 +355,17 @@ footer {
 .product-modal {
   background-color: #F7E8EA !important;
 }
+/* SHOPGUNA COLOUR TEST */
+body {
+  background: #F7E8EA !important;
+}
+.hero {
+  background: #E9CCD3 !important;
+}
+.hero h1 em {
+  color: #000000 !important;
+}
+.btn-dark {
+  background: #B97991 !important;
+  color: #000000 !important;
+}
